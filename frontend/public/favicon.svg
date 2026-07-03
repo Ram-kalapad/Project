@@ -1,0 +1,64 @@
+<svg width="256" height="256" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Circuit Nodes -->
+  <!-- Middle -->
+  <path d="M 128,125 V 50" stroke="#007F66" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="128" cy="35" r="14" stroke="#007F66" stroke-width="12" fill="white"/>
+  
+  <!-- Left -->
+  <path d="M 115,115 L 80,80 V 55" stroke="#007F66" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="80" cy="40" r="14" stroke="#007F66" stroke-width="12" fill="white"/>
+
+  <!-- Right -->
+  <path d="M 141,115 L 176,80 V 55" stroke="#007F66" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="176" cy="40" r="14" stroke="#007F66" stroke-width="12" fill="white"/>
+
+  <!-- Book Base - Dark Navy #002244 -->
+  <path d="M 128,125 
+           C 95,95 65,95 50,105 
+           V 185 
+           C 65,175 95,175 128,205 
+           C 161,175 191,175 206,185 
+           V 105 
+           C 191,95 161,95 128,125 Z" 
+        fill="#002244"/>
+
+  <!-- Inner Book Pages (Cutout) -->
+  <path d="M 124,134 
+           C 97,108 72,108 60,116 
+           V 173 
+           C 72,165 97,165 124,190 
+           Z" 
+        fill="white"/>
+
+  <path d="M 132,134 
+           C 159,108 184,108 196,116 
+           V 173 
+           C 184,165 159,165 132,190 
+           Z" 
+        fill="white"/>
+
+  <!-- Secondary pages folds -->
+  <path d="M 50,193 
+           C 65,183 95,183 128,213 
+           C 95,188 65,188 50,198 Z" 
+        fill="#002244"/>
+
+  <path d="M 206,193 
+           C 191,183 161,183 128,213 
+           C 161,188 191,188 206,198 Z" 
+        fill="#002244"/>
+
+  <!-- Third page folds (Lowest) -->
+  <path d="M 55,202 
+           C 70,192 98,192 128,220 
+           C 98,198 70,198 55,206 Z" 
+        fill="#002244"/>
+
+  <path d="M 201,202 
+           C 186,192 158,192 128,220 
+           C 158,198 186,198 201,206 Z" 
+        fill="#002244"/>
+
+  <!-- Bookmark -->
+  <polygon points="152,105 172,105 172,148 162,138 152,148" fill="#002244"/>
+</svg>
